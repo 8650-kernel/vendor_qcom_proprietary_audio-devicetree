@@ -15,32 +15,41 @@ endif
 
 ifeq ($(CONFIG_ARCH_PINEAPPLE), y)
 dtbo-y += pineapple-audio.dtbo \
-                 pineapple-audio-cdp.dtbo \
-                 pineapple-audio-wsa883x-cdp.dtbo \
-                 pineapple-audio-cdp-nfc.dtbo \
-                 pineapple-audio-mtp.dtbo \
-                 pineapple-audio-mtp-nfc.dtbo \
-                 pineapple-audio-qrd.dtbo \
-                 pineapple-audio-atp.dtbo \
-                 pineapple-audio-rumi.dtbo \
-                 pineapple-audio-rcm.dtbo \
-                 pineapple-audio-qrd-sku2.dtbo \
-                 pineapplep-audio-hdk.dtbo \
-                 pineapplep-audio-aim500.dtbo \
-                 pineapplep-audio-aim500-v2.dtbo \
-                 cliffs-audio.dtbo \
-                 cliffs-audio-mtp.dtbo \
-                 cliffs7-audio-mtp.dtbo \
-                 cliffs-audio-qrd.dtbo \
-                 cliffs7-audio-qrd.dtbo \
-                 cliffs-audio-cdp.dtbo \
-                 cliffs7-audio-cdp.dtbo \
-                 cliffs-audio-rcm.dtbo \
-                 cliffs7-audio-rcm.dtbo \
-                 cliffs-audio-mtp-wcd9395.dtbo \
-                 cliffs7-audio-mtp-wcd9395.dtbo \
-                 cliffs-audio-atp.dtbo \
-                 cliffs7-audio-atp.dtbo
+                 cliffs-audio.dtbo
+#                 pineapple-audio-cdp.dtbo \
+#                 pineapple-audio-wsa883x-cdp.dtbo \
+#                 pineapple-audio-cdp-nfc.dtbo \
+#                 pineapple-audio-mtp.dtbo \
+#                 pineapple-audio-mtp-nfc.dtbo \
+#                 pineapple-audio-qrd.dtbo \
+#                 pineapple-audio-atp.dtbo \
+#                 pineapple-audio-rumi.dtbo \
+#                 pineapple-audio-rcm.dtbo \
+#                 pineapple-audio-qrd-sku2.dtbo \
+#                 pineapplep-audio-hdk.dtbo \
+#                 pineapplep-audio-aim500.dtbo \
+#                 pineapplep-audio-aim500-v2.dtbo \
+#                 cliffs-audio-mtp.dtbo \
+#                 cliffs7-audio-mtp.dtbo \
+#                 cliffs-audio-qrd.dtbo \
+#                 cliffs7-audio-qrd.dtbo \
+#                 cliffs-audio-cdp.dtbo \
+#                 cliffs7-audio-cdp.dtbo \
+#                 cliffs-audio-rcm.dtbo \
+#                 cliffs7-audio-rcm.dtbo \
+#                 cliffs-audio-mtp-wcd9395.dtbo \
+#                 cliffs7-audio-mtp-wcd9395.dtbo \
+#                 cliffs-audio-atp.dtbo \
+#                 cliffs7-audio-atp.dtbo
+#OPLUS_DTS_OVERLAY start
+dtbo-y += oplus/waffle-22825-audio-pineapple-overlay.dtbo
+dtbo-y += oplus/audi-23803-audio-cliffs-overlay.dtbo
+dtbo-y += oplus/corvette-23814-audio-pineapple-overlay.dtbo
+dtbo-y += oplus/caihong-23926-audio-pineapple-overlay.dtbo
+dtbo-y += oplus/avalon-24211-audio-cliffs-overlay.dtbo
+dtbo-y += oplus/giulia-23851-audio-pineapple-overlay.dtbo
+dtbo-y += oplus/lexus-24881-audio-cliffs-overlay.dtbo
+#OPLUS_DTS_OVERLAY end
 endif
 
 ifeq ($(CONFIG_ARCH_VOLCANO), y)
@@ -65,6 +74,9 @@ dtbo-y += volcano-audio.dtbo \
 		volcano6i-audio-mtp-wcd9395-moselle.dtbo \
 		volcano6i-audio-mtp-moselle-wingmate.dtbo \
 		volcano6i-audio-qrd-moselle.dtbo
+#OPLUS_DTS_OVERLAY start
+dtbo-y += oplus/prado-25811-audio-volcano-overlay.dtbo
+#OPLUS_DTS_OVERLAY end
 endif
 
 ifeq ($(CONFIG_ARCH_PITTI), y)
